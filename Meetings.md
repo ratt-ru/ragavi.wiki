@@ -42,7 +42,8 @@ Specifications for plot 1 thus changed to:
 
 Updated specifications for plot 2:
 - Have a grid of n_scans x n_frequency chunks
-- Each item on the grid to display the amplitude vs phase plot of that scan and frequency chunk
+- Each item on the grid to display the amplitude vs phase plot of that scan and frequency chunk.
+[[/images/scan_vs_frequency_chunks.svg]]
 ----
 
 
@@ -72,7 +73,7 @@ Plot 2 specifications:
 ### Current Status
 The plot below was generated as per the previous plot 1 requirement.
 
-*insert ant1 vs ant2 plot*
+[[/images/ant1_vs_ant2.svg]]
 
 Showing the mean and variance of amplitude over time and over frequency in the different diagonals.
 
