@@ -30,7 +30,7 @@ The current plot should be divided into 2 plots:
 ### Current Status
 The following plot was generated
 
-*insert mean & standard deviation vs baseline plot here*
+[[/images/mean_std_vs_baseline.png]]
 
 However, this plot was not the intended one and was due to the earlier specification for this plot which was *plot showing the mean and standard deviation of each baseline **for all time and frequency***.
 
@@ -85,6 +85,7 @@ The implementation action on click of a grid element was still under investigati
 The same was done for phase. These plots were done in matplotlib as options for bokeh were explored.
 
 ### To Do:
+
 - Plotting tool for plot 2 was still under constructIon.
 
 ----
@@ -93,6 +94,7 @@ The same was done for phase. These plots were done in matplotlib as options for 
 ## 14th May 2019
 
 ### Current Status
+
 A problem was encountered during data processing for plot 2. It was necessary to bin the data into frequency chance and a viable solution was to partition the dask array into the required specified chunks. The problem was assining bin numbers to each partition thereafter.
 
 ### To Do
@@ -135,3 +137,29 @@ The colorbar was limited in size because it was "not possible" to add a long col
 ----
 
 
+## 29th May 2019
+
+### Current Status
+- Onclick function now working
+- Plots centered on the central median of the mean of the data
+- Colors and colorbar now showing the deviation from the central mean.
+
+### To Do
+For scan vs frequency chunk plot:
+ - Represent percentage of flagged data on top of the variance.
+ - Display percentage data flagged on hover tooltip.
+ - Represent **percentage deviation** from median mean in colorbar instead.
+ - Reduce plot size to fit on screen
+ - Represent variance as ellipse instead with median across frequency chunk and median across each scan
+ - Make scale logarithmic
+
+For antenna1 vs antenna2 plot:
+- Test with a large dataset
+----
+
+
+## 4th June 2019
+
+### Current status
+[This plot](./images/ant1_vs_ant2.html) was generated for ant1 vs ant2.
+Where the lower diagonal is represents averages in amplitude over frequency and upper diagonal represents averages in amplitude over time.
