@@ -161,5 +161,18 @@ For antenna1 vs antenna2 plot:
 ## 4th June 2019
 
 ### Current status
-[This plot](./images/ant1_vs_ant2.html) was generated for ant1 vs ant2.
-Where the lower diagonal is represents averages in amplitude over frequency and upper diagonal represents averages in amplitude over time.
+The script for ant1 vs ant2 was tested on a larger dataset and resulted in
+
+[[/images/ant1_vs_ant2_60_antennas.png]]
+
+This dataset had 60 antennas and the lower diagonal is represents averages in amplitude over frequency and upper diagonal represents averages in amplitude over time.
+
+Suggested changes from the previous meeting were implemented, with the exception of the **ellipse** and resulted in:
+
+[[/images/scan_vs_freqchunk_standalone_colorbar_lessscans.png]]
+
+For the same number of scans  and
+
+[[/images/scan_vs_freqchunk_standalone_colorbar.png]]
+
+for a larger number of scans.
