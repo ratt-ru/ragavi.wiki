@@ -1,6 +1,6 @@
 # Radio Astronomy Gains and Visibility Inspector [**`ragavi`**]
 
-A python based software to aid in the visualisation of radioastronomy data reduction by-products: *gains* and  *visibilities* that can be used within a notebok environment (Jupyter) or as a commandline tool.
+A python based software to aid in the visualisation of radioastronomy data reduction by-products: *gains* and  *visibilities* that can be used within a notebook environment (Jupyter) or as a commandline tool.
 
 ###  Visibilities
 Axes supported by the visibility plotter are as listed. **In brackets** are the arguments to input.
@@ -33,7 +33,7 @@ With iterations over
 
 
 ### Visibility plotter
-Currenly only run in command line mode and currently **does not** require the installation of ragavi as they are not yet intergrated. You **must however install the requirements from the requirements.txt ** file in some virtual environment.
+Currently only run in command line mode and currently **does not** require the installation of ragavi as they are not yet intergrated. You **must however install the requirements from the requirements.txt ** file in some virtual environment.
 
 Running `python visibilities.py -h` brings up a help output that you may use also
 You do however need the script which can be found by cloning the branch [here](https://github.com/ratt-ru/ragavi/tree/visibilities/ragavi).
@@ -56,14 +56,14 @@ They include:
 
   - Antenna1 vs Antenna2 grid whose summary plot show the mean and standard deviation of each baseline as a function of time in one diagonal and a function of frequency in the other.  On clicking any item on this grid, a waterfall plot, showing variations in in both time and quantity of the measured datum is displayed. This is currently limited to amplitude and phase data.
   
-  -  Scan vs Frequency chunk grid. In this plot, the summary is represented by 2 circles; one showing the variance of the data in that frequency chunk and scan while the other shows the percentage of data that is flagged in that particular chunk and scan. On clickin any element in this grid, and amplitude vs Phase plot is displayed. This plot is useful as it provides some insight on the calibration process by showing how much amplitude varies with phase. An ideal calibration process should result in a plot that is mostly centered around 0.
+  -  Scan vs Frequency chunk grid. In this plot, the summary is represented by 2 circles; one showing the variance of the data in that frequency chunk and scan while the other shows the percentage of data that is flagged in that particular chunk and scan. On clicking any element in this grid, and amplitude vs Phase plot is displayed. This plot is useful as it provides some insight on the calibration process by showing how much amplitude varies with phase. An ideal calibration process should result in a plot that is mostly centered around 0.
   
 Currently there are two separate,
-rudimentary and experimental scripts that are used to generate these plots. These however,  require the use the bokeh server to achieve synchronisation betweeen the plot and what is displayed and allow the generation of a new plot on demand. These plots have been separated from the visibility plotter because they require slightly more work to set up and require bespoke layouts and thus integration has not been accomplished yet meaning that in order to run them, one must edit the script itself as it does not take in any command line arguements yet, a feature that is due to be introduced because of the nature of use of the tools.
+rudimentary and experimental scripts that are used to generate these plots. These however,  require the use the bokeh server to achieve synchronisation between the plot and what is displayed and allow the generation of a new plot on demand. These plots have been separated from the visibility plotter because they require slightly more work to set up and require bespoke layouts and thus integration has not been accomplished yet meaning that in order to run them, one must edit the script itself as it does not take in any command line arguments yet, a feature that is due to be introduced because of the nature of use of the tools.
 
 For Scan vs Frequency chunk the following should be edited to get script working:
 
-- `bin_width`: Size of bins within which frequncies will be chunked and averaged together. Determines the number of chunks that are generated.
+- `bin_width`: Size of bins within which frequencies will be chunked and averaged together. Determines the number of chunks that are generated.
 - `field_id`: The field whose data is to be processed.
 - `ms_name`: path to the ms you want to visualise.
 -`corr`: Correlation index that needs to be selected.
@@ -80,7 +80,7 @@ Antenna1 vs Antenna2:
 
 #### Scan vs Frequency Chunk Plots
 - Create Grid of **number_of_scans x number_of_frequncy_bins**
--  On click generates amplitude vs Phase plot for that element (scan, frequncy chunk) in the grid.
+-  On click generates amplitude vs Phase plot for that element (scan, frequency chunk) in the grid.
 - Represent variance as a circle of radius==variance
 - Represent percentage deviation from central mean with a color + a colour bar
 - Represent percent of data flagged, with circle overlaid on that of variance.
@@ -110,11 +110,11 @@ In order to generate scan vs frequency chunks:
   - Check if that field_id == field id in current chunk. If so:
     - Preprocess the data, calculate amplitude, phase etc. and store the data in an xarray dataset
     - Chunk the data into the desired chunk sizes
-    - Convert the xarray dataset into a dask dataframe. This will result in a dataframe containing the number of paritions that result from the chunking process.
-    - Create a new column that contains assigned chunk numbers to each of the paritions. This can be done easily now because once data is chunked in the xarray dataset, the number of parititions created there, is propagated to the dask dataframe.
+    - Convert the xarray dataset into a dask dataframe. This will result in a dataframe containing the number of partitions that result from the chunking process.
+    - Create a new column that contains assigned chunk numbers to each of the partitions. This can be done easily now because once data is chunked in the xarray dataset, the number of partitions created there, is propagated to the dask dataframe.
     - Group the dataframe based on the chunk number and SCAN_NUMBER. This should result in a dataframe with **number_of_scans x number_of_frequency_chunks** groups
-    - Apply reduction functions to the resulting groups. This results in the calculation of the mean and sigma per scan per frequency chunk meaning that there will be reduandant values for mean and sigma in each groups.
-    - Drop the rows with duplicate values in the *mean data* column. We then end up with the number of rows in the column corresponding to the exact number of groups described previously. We use this column because the mean of an enitire group will be the same.
+    - Apply reduction functions to the resulting groups. This results in the calculation of the mean and sigma per scan per frequency chunk meaning that there will be redundant values for mean and sigma in each groups.
+    - Drop the rows with duplicate values in the *mean data* column. We then end up with the number of rows in the column corresponding to the exact number of groups described previously. We use this column because the mean of an entire group will be the same.
     - Iterate over these rows plotting the required parameters.
     
  
@@ -122,7 +122,7 @@ In order to generate scan vs frequency chunks:
 
  - Using `xarray-ms`, chunk the data based on DATA_DESC_ID, FIELD_ID, ANTENNA1 and ANTENNA2. This outputs a list of length **N_baselines x N_unique_field_ids x N_unique_data_desc_ids**.
  - While Iterating over this list:
- 
+
   - Check if that field_id == field id in current chunk. If so:
     - Create a numpy grid array of n_antennas x n_antennas to allow for easier organisation of the grid elements
     - Preprocess the data for amplitude / phase / real / imaginary
