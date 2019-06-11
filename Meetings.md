@@ -219,7 +219,7 @@ Meeting was adjourned to the 6th of June.
 
 - **Write up Techinical Specification of plots supported.**
 - Replace lines with scatter plots in the antenna vs antenna plot.
-- Compate amplitude to median amplitude.
+- Compare amplitude to median amplitude.
 - Make circle size logarithmic.
 
 ----
