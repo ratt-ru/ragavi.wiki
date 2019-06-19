@@ -90,7 +90,7 @@ Antenna1 vs Antenna2:
 - `corr`:   Correlation index that needs to be selected.
 - `yaxis`: Actual quantity to display i.e either amplitude or phase or real or imaginary.
 
-To launch either of the plots using the bokeh server, use:
+An example to launch one of the scripts using the bokeh server:
 
 `bokeh serve bk_ant1_vs_ant2.py --port 8888 `
 
