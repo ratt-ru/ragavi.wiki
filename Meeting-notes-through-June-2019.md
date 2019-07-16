@@ -9,7 +9,7 @@ The Real vs Imaginary plot currently being plotted on a grid, whose axes are ANT
 This poses challenges :
 
 - For a large number of baselines, the plot becomes too **busy**  and bulky to render on the web-browser.
-- Given that for 16 antennas there are already 120 baselines, the plots are too many and too small to be seen clearly because they are being datashaded making infinitely small and vague for the "Not so large" data.
+- Given that for 16 antennas there are already 120 baselines, the plots are too many and too small to be seen clearly because they are being *datashaded* making infinitely small and vague for the "Not so large" data.
 A **wrong** approach  was taken and therefore steps to correct it are as follows :
 
 ### To Do
@@ -27,7 +27,6 @@ The current plot should be divided into 2 plots:
 - Field should remain specifiable in the command line.
 
 ----
-
 
 ## 30th April 2019
 
@@ -68,11 +67,11 @@ The same applies for the scan vs frequency chunk grid plot.
 
 Plot 1 specifications therefore changed to:
 
--  A plot showing the median and standard deviation for each single baseline over time on one diagonal and over frequency in the other diagonal for both amplitude and phase.
+- A plot showing the median and standard deviation for each single baseline over time on one diagonal and over frequency in the other diagonal for both amplitude and phase.
 
 [[/images/amp_grid_time_and_frequency.svg | Antenna1 vs Antenna2 grid layout]]
 
-This will give a summary for each baseline and reduce the computing need for rendering all data for that specific plot. 
+This will give a summary for each baseline and reduce the computing need for rendering all data for that specific plot.
 
 - On clicking a single item on the grid, a waterfall plot with the data for that specific baseline in all time and frequency should appear.
 
@@ -95,12 +94,9 @@ The plot below was generated as per the previous plot 1 requirement.
 
 Showing the mean and variance of amplitude over time and over frequency in the different diagonals.
 
-The implementation action on click of a grid element was still under investigation, however the following plot was expected
+The implementation action on click of a grid element was still under investigation
 
-*insert waterfall for a single baseline.*
-
-
-The same was done for phase. These plots were done in matplotlib as options for bokeh were explored.
+The same was done for phase. These plots were done in `matplotlib` as options for bokeh were explored.
 
 ### To Do:
 
@@ -113,7 +109,7 @@ The same was done for phase. These plots were done in matplotlib as options for 
 
 ### Current Status
 
-A problem was encountered during data processing for plot 2. It was necessary to bin the data into frequency chance and a viable solution was to partition the dask array into the required specified chunks. The problem was assining bin numbers to each partition thereafter.
+A problem was encountered during data processing for plot 2. It was necessary to bin the data into frequency chance and a viable solution was to partition the `dask` array into the required specified chunks. The problem was assigning bin numbers to each partition thereafter.
 
 ### To Do
 
@@ -125,16 +121,10 @@ A problem was encountered during data processing for plot 2. It was necessary to
 
 ## 17th May 2019
 
-### Current Status
-
-Plot 2 was generated using bokeh
-
-*insert bokeh plot here*
-
 ### To Do:
 
 - Only show the axes on the extreme edges
-- Add a colorbar to the plot
+- Add a color bar to the plot
 - Add the on click action
 
 ----
@@ -150,14 +140,16 @@ The following plot was generated
 
 Onclick action on the plot is active but still buggy, the correct plot is not being rendered. 
 This however required the use of the bokeh server to enable the use synchronisation between the plot and python callbacks generating the plot with the full data.
-The colorbar was limited in size because it was "not possible" to add a long colorbar for a grid plot in bokeh, as the grid layout is currently manually organised.
+The color bar was limited in size because it was "not possible" to add a long color bar for a grid plot in bokeh, as the grid layout is currently manually organised.
 
 ### To Do:
+
 - Add the frequency ranges for showing the start and end frequency for each of the available chunks.
 - Ensure correct amplitude vs phase plot is produced
 - Center all the plots to a universal median i.e the median of the available medians to avoid the shifting of plots.
 - Make bounding box of the plots dynamically change in size depending on the number of items in a grid.
-- Add an S.I. unit to the colorbar.
+- Add an S.I. unit to the color bar.
+
 ----
 
 
@@ -167,7 +159,7 @@ The colorbar was limited in size because it was "not possible" to add a long col
 
 - Onclick function now working
 - Plots centered on the central median of the mean of the data
-- Colors and colorbar now showing the deviation from the central mean.
+- Colors and color bar now showing the deviation from the central mean.
 
 ### To Do
 
@@ -175,7 +167,7 @@ For scan vs frequency chunk plot:
 
 - Represent percentage of flagged data on top of the variance.
 - Display percentage data flagged on hover tooltip.
-- Represent **percentage deviation** from median mean in colorbar instead.
+- Represent **percentage deviation** from median mean in color bar instead.
 - Reduce plot size to fit on screen
 - Represent variance as ellipse instead with median across frequency chunk and median across each scan
 - Make scale logarithmic
@@ -213,11 +205,11 @@ Meeting was adjourned to the 6th of June.
 ----
 
 
-##  6th June 2019
+## 6th June 2019
 
 ### To Do
 
-- **Write up Techinical Specification of plots supported.**
+- **Write up Technical Specification of plots supported.**
 - Replace lines with scatter plots in the antenna vs antenna plot.
 - Compare amplitude to median amplitude.
 - Make circle size logarithmic.

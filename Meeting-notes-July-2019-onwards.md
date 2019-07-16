@@ -21,14 +21,16 @@ Add for the newly supported table
 
 For thesis
 
-- Trello board and outline done.
+- *Trello* board and outline done.
 
 ### To Do
 
--
+- Investigate flagging callback malfunction
+- Fix glyph alpha selection
+- Add outline to flagged data
+- Refine error bars
 
-
------------------------
+----
 
 ## 9th July 2019
 
@@ -53,7 +55,7 @@ For thesis
 - Create a `trello` board for thesis
 - Develop a thesis outline
 
-----------------------
+----
 
 ## 2nd July 2019
 
@@ -71,3 +73,10 @@ For ragavi
 - Add a field selector, glyph alpha selector to the selection panels
 - Denote different fields with different markers
 - Make the `fields` flag optional and plot all fields on the same plot by default
+
+For the visibility plotter:
+
+- Have ability to toggle flagged data
+- Include time in the waterfall plots
+- Have an ability to show a subset of the antennas. In batches maybe...
+- Have a selector for real and imaginary as well
