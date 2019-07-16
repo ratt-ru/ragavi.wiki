@@ -11,6 +11,7 @@ For ragavi
 - Control sizes were reduced
 - Flag button implemented
 - Now supports D-Jones tables
+- Legends moved to bottom of plot
 
 Ragavi current status is:
 [[/images/new_interface.png]]
