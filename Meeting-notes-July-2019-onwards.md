@@ -1,3 +1,72 @@
-@Mulan-94 please enter meeting notes here.
+# Visibilities Visualisation Meetings
 
-Most recent at top.
+## 16th July 2019
+
+### Current Status
+For ragavi
+
+- Time axis labels changed
+- Medians moved to plot title
+- Automatic plot scaling enabled
+- Control sizes were reduced
+- Flag button implemented
+- Now supports D-Jones tables
+
+Ragavi current status is:
+[[/images/new_interface.png]]
+
+Add for the newly supported table
+[[/images/d_jones.png]]
+
+For thesis
+
+- Trello board and outline done.
+
+### To Do
+
+-
+
+
+-----------------------
+
+## 9th July 2019
+
+### Current Status
+
+- Field selector and glyph alpha selector were implemented
+- Different fields denoted with different markers
+- Controls were re-organised
+- `fields` flag now fully optional
+
+### To Do
+
+- Add font size selector
+- Add field marker to field label.
+- Reduce size of smaller font
+- Change time axis labels from "Time [s]" to "Time bin"
+- Re-organise controls
+- Reduce control sizes
+- Display medians on plot title
+- Develop way to show flagged and un-flagged data
+- Enable automatic plot Scaling
+- Create a `trello` board for thesis
+- Develop a thesis outline
+
+----------------------
+
+## 2nd July 2019
+
+### Current Status
+
+Ragavi now plots multiple fields on the same.
+For each different field, depending on the field id, a line of width==field_id is added to the marker.
+i.e. field 0 will have a outline line of width=0, field 1: width=1 etc as shown below
+
+[[/images/multiple_fields_with_outline.png]]
+
+### To Do
+For ragavi
+
+- Add a field selector, glyph alpha selector to the selection panels
+- Denote different fields with different markers
+- Make the `fields` flag optional and plot all fields on the same plot by default
