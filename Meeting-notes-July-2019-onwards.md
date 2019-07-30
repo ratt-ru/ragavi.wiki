@@ -7,13 +7,13 @@ With the radius==σ and area==σ^2
 
 [[/images/chunk_vs_scan_without log.png|alt=Without any log]]
 
-With the radius==ln{σ^2} inital status
+With the radius== |ln{σ}| and 6 frequency chunks
 
-[[/images/scan_vs_chunk_with_natural_log_initial.png|alt=With natural log initial status]]
+[[/images/with_6_chunks.png|alt=With natural log initial status]]
 
-With the radius==ln{σ^2} zoomed out
+With the radius== |ln{σ}| and 40 frequency chunks
 
-[[/images/scan_vs_chunk_with_natural_log.png|alt=With natural log after zoom out]]
+[[/images/with_40_chunks.png|alt=With natural log initial status]]
 
 ## To Do
 
