@@ -1,8 +1,51 @@
 # Visibilities Visualisation Meetings
 
+### 30th July 2019
+
+## Current status
+With the radius==σ and area==σ^2
+
+[[/images/chunk_vs_scan_without log.png|alt=Without any log]]
+
+With the radius==ln{σ^2}
+
+[[/images/scan_vs_chunk_with_natural_log_initial.png|alt=With natural log initial status]]
+
+[[/images/scan_vs_chunk_with_natural_log.png|alt=With natural log after zoom out]]
+
+## To Do
+
+
+## 23rd July 2019
+
+### Current Status
+
+- Glyph alpha selectors discovered not to be malfunctioning. Alpha of the glyphs was not changing due to over-plotting
+- Error bars are now represented by whiskers
+- Option of showing flagged data flag moved from a button to a checkbox
+- Flagged data is denoted by triangles rotated at an angle. No outline because this would mean adding an outline to all the data where flagged data appears
+- Legends are now linked
+
+[[/images/plot_with_inactive_flags.png|alt=plot showing only data that was not flagged out]] 
+
+[[/images/plot_with_active_flags.png|alt=plot including data that was flagged out]]
+
+### To Do
+For the scan_vs_chunk plot
+
+- Put scans on the x-axis and chunks on the y-axis
+- Reduce the sizes of the box containers of the plot
+
+For thesis
+
+- Move section 2.1 to chapter 3
+- Move section 2.2 to chapter 4
+- Rename chapter 4 to Pipeline visualisation tools
+
 ## 16th July 2019
 
 ### Current Status
+
 For ragavi
 
 - Time axis labels changed
@@ -14,10 +57,10 @@ For ragavi
 - Legends moved to bottom of plot
 
 Ragavi current status is:
-[[/images/new_interface.png]]
+[[/images/new_interface.png|alt=The new ragavi look]]
 
 Add for the newly supported table
-[[/images/d_jones.png]]
+[[/images/d_jones.png|alt=Djones table plotted]]
 
 For thesis
 

@@ -215,3 +215,22 @@ Meeting was adjourned to the 6th of June.
 - Make circle size logarithmic.
 
 ----
+
+## 17th - 21st June 2019 [Cagliari Busy Week]
+
+## To Do
+
+- Fix scaling of antenna vs antenna plot
+- Square the radius of circle denoting flagged data
+- Change labels on delay plot from `amplitude` to `delay (ns)`
+- Plot all fields available in the same plot
+- Make field flag optional
+- Plot all correlations be default unless otherwise
+- Finish up the grid plots
+
+----
+
+
+## 25th June 2018
+
+Meeting Adjourned.
