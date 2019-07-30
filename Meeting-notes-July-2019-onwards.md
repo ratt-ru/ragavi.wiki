@@ -7,9 +7,11 @@ With the radius==σ and area==σ^2
 
 [[/images/chunk_vs_scan_without log.png|alt=Without any log]]
 
-With the radius==ln{σ^2}
+With the radius==ln{σ^2} inital status
 
 [[/images/scan_vs_chunk_with_natural_log_initial.png|alt=With natural log initial status]]
+
+With the radius==ln{σ^2} zoomed out
 
 [[/images/scan_vs_chunk_with_natural_log.png|alt=With natural log after zoom out]]
 
@@ -26,7 +28,10 @@ With the radius==ln{σ^2}
 - Flagged data is denoted by triangles rotated at an angle. No outline because this would mean adding an outline to all the data where flagged data appears
 - Legends are now linked
 
+Showing only data that is not flagged out
+
 [[/images/plot_with_inactive_flags.png|alt=plot showing only data that was not flagged out]] 
+Including data that is flagged out
 
 [[/images/plot_with_active_flags.png|alt=plot including data that was flagged out]]
 
