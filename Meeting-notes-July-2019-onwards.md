@@ -1,8 +1,22 @@
 # Visibilities Visualisation Meetings
 
-### 30th July 2019
+## 6th Aug 2019
 
-## Current status
+### Current Status
+
+Scan_vs_chunk plots
+- Still working on the data groupings but the rest of the enhancements have been implemented and fixes made
+
+Current status of the plot:
+
+[[/images/6_aug_2019_status_with_sigmas.png|alt=With sigmas]]
+
+### To Do
+
+
+## 30th July 2019
+
+### Current Status
 With the radius==σ and area==σ^2
 
 [[/images/chunk_vs_scan_without log.png|alt=Without any log]]
@@ -17,6 +31,20 @@ With the radius== |ln{σ}| and 40 frequency chunks
 
 ## To Do
 
+For scan_vs_chunk plot
+
+- Change label backgrounds to white
+- Only put the central frequency as chunk label
+- Change color bar to log scale
+- Add sigma ellipses to the amplitude vs phase plot
+- Have a possibility of grouping by antenna, baseline, uvdistance vs frequency chunk and time chunk for this plot
+
+For antenna vs antenna
+
+- Have different types of stats shown on each pair of plots for a single baseline and provide options for this choice.
+
+Overall
+- Have a TAQL query option
 
 ## 23rd July 2019
 
