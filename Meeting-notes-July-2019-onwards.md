@@ -11,6 +11,9 @@ Current status of the plot:
 
 [[/images/6_aug_2019_status_with_sigmas.png|alt=With sigmas]]
 
+The data used here is calibrated data from [this](https://casaguides.nrao.edu/index.php/VLA_Continuum_Tutorial_3C391-CASA4.6#Applying_the_Calibration) tutorial.
+Color bar seems smaller and crowded because height of the colorbar depends on the number of rows in the grid and I chose to have 1 frequency chunk containing all the frequencies. The circles *seem* almost identical in size but are not, I presume because of the use of the natural log to derive their radius and so their differences are really small.
+
 ### To Do
 
 
