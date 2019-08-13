@@ -9,9 +9,14 @@
 - Combine the grid plots into a single plot**
 
 Currently
+
 casa | ragavi
 -----|--------
 [[/images/amp_uvwave_casa.png]]  | [[/images/amp_uvwave_ragavi.png]]
+
+
+### To Do
+- Finish up!
 
 ## 6th Aug 2019
 
