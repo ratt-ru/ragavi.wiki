@@ -9,8 +9,9 @@
 - Combine the grid plots into a single plot**
 
 Currently CASA vs ragavi
-
-![[/images/amp_uvwave_casa.png|alt=casa]] ![[/images/amp_uvwave_ragavi.png|alt=ragavi]]
+casa                                      | ragavi    
+:----------------------------------------:|:----------------------------------------:
+[[/images/amp_uvwave_casa.png|alt=casa]]  | [[/images/amp_uvwave_ragavi.png|alt=ragavi]]
 
 
 ## 6th Aug 2019
