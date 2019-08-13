@@ -8,11 +8,10 @@
 - Have 2 binaries for the different parts of ragavi: *gain plotter and visibility plotter*
 - Combine the grid plots into a single plot**
 
-Currently CASA vs ragavi
-casa                                      | ragavi    
-:----------------------------------------:|:----------------------------------------:
-[[/images/amp_uvwave_casa.png|alt=casa]]  | [[/images/amp_uvwave_ragavi.png|alt=ragavi]]
-
+Currently
+casa | ragavi
+-----|--------
+[[/images/amp_uvwave_casa.png]]  | [[/images/amp_uvwave_ragavi.png]]
 
 ## 6th Aug 2019
 
