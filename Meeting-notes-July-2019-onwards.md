@@ -1,5 +1,21 @@
 # Visibilities Visualisation Meetings
 
+# 13th Aug 2019
+
+### Current Status
+
+- Implemented suggested features on the visibility plotter testing and fixing ongoing
+- Have 2 binaries for the different parts of ragavi: *gain plotter and visibility plotter*
+- Combine the grid plots into a single plot**
+
+Currently
+
+[[/images/amp_uvwave_casa.png|alt=casa]]
+
+[[/images/amp_uvwave_ragavi.png|alt=ragavi]]
+
+
+
 ## 6th Aug 2019
 
 ### Current Status
@@ -15,7 +31,8 @@ The data used here is calibrated data from [this](https://casaguides.nrao.edu/in
 Color bar seems smaller and crowded because height of the colorbar depends on the number of rows in the grid and I chose to have 1 frequency chunk containing all the frequencies. The circles *seem* almost identical in size but are not, I presume because of the use of the natural log to derive their radius and so their differences are really small.
 
 ### To Do
-
+- Finish up on the visibility plotter
+- Add this feature: *a possibility of grouping by antenna, baseline, uvdistance vs frequency chunk and time chunk for this the scan vs chunks plot*
 
 ## 30th July 2019
 
