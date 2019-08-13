@@ -1,6 +1,6 @@
 # Visibilities Visualisation Meetings
 
-# 13th Aug 2019
+## 13th Aug 2019
 
 ### Current Status
 
@@ -8,12 +8,9 @@
 - Have 2 binaries for the different parts of ragavi: *gain plotter and visibility plotter*
 - Combine the grid plots into a single plot**
 
-Currently
+Currently CASA vs ragavi
 
-[[/images/amp_uvwave_casa.png|alt=casa]]
-
-[[/images/amp_uvwave_ragavi.png|alt=ragavi]]
-
+![[/images/amp_uvwave_casa.png|alt=casa]] ![[/images/amp_uvwave_ragavi.png|alt=ragavi]]
 
 
 ## 6th Aug 2019
