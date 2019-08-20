@@ -1,5 +1,35 @@
 # Visibilities Visualisation Meetings
 
+## 20th Aug 2019
+
+### Current  status
+
+- Implemented some features required for the visibility plotter
+- Created a new binary for the plotter under the name `ragavi-vis`. 
+- Ragavi ready for release with the new visibility plotter.
+
+Testing was done for all the combinations of x and y.
+#### Test conditions
+
+The following were plotted for each test
+- All correlations
+- All fields
+- All spectral windows
+- All channels
+
+For Measurement sets with sizes ~1GB, ~6GB and ~40GB, with an aim of estimating
+
+- Amount of time each combination takes (for each combination of x and y) to be plotted
+- Corresponding sizes of the output HTML files with respect to input MS
+- Approximate time taken to plot MS with different sizes
+
+Output file size vs input MS size | MS size vs plotting time | Time fo each plot with each ms |
+-----|--------|--------|
+[[/images/htm_size_vs_ms_size.png]]  | [[/images/ms_size_vs_plot_time.png]] | [[/images/ms_size_vs_plot_time_grouping_combos.svg]]
+
+
+---
+
 ## 13th Aug 2019
 
 ### Current Status
@@ -16,7 +46,10 @@ casa | ragavi
 
 
 ### To Do
+
 - Finish up!
+
+---
 
 ## 6th Aug 2019
 
@@ -68,6 +101,8 @@ For antenna vs antenna
 Overall
 - Have a TAQL query option
 
+---
+
 ## 23rd July 2019
 
 ### Current Status
@@ -96,6 +131,8 @@ For thesis
 - Move section 2.1 to chapter 3
 - Move section 2.2 to chapter 4
 - Rename chapter 4 to Pipeline visualisation tools
+
+---
 
 ## 16th July 2019
 
