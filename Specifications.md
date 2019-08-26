@@ -1,5 +1,7 @@
 # Radio Astronomy Gains and Visibility Inspector [**`ragavi`**]
 
+[[ragavi_doc|ragavi.pdf]]
+
 A python based software to aid in the visualisation of radio astronomy data reduction by-products: *gains* and  *visibilities* that can be used within a notebook environment (Jupyter) or as a command line tool.
 
 ## Visibilities
