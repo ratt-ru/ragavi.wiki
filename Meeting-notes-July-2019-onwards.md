@@ -8,9 +8,8 @@
 
 #### Testing with a large MS
  This was done using a ~1.7T Measurement Set and the test ran to completion. However, some difficulties were encountered:
- 
-    - Calculating minimum and maximum values from this dataset took ~25 minutes
-    - After execution of `ragavi-vis`, there was no HTML output. This should not be the case as a default name is given to the output file in the absence of a custom name. Investigation ongoing
+- Calculating minimum and maximum values from this dataset took ~25 minutes
+- After execution of `ragavi-vis`, there was no HTML output. This should not be the case as a default name is given to the output file in the absence of a custom name. **Investigation ongoing**
 
 ----
 
