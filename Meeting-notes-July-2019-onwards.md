@@ -1,8 +1,21 @@
 # Visibilities Visualisation Meetings
 
+## 27th Aug 2019
+
+### Current status
+- Added progress bar to ragavi-vis
+- Improved documentation to ragavi. May be ready for Read the Docs
+
+#### Testing with a large MS
+ This was done using a ~1.7T Measurement Set and the test ran to completion. However, some difficulties were encountered:
+    - Calculating minimum and maximum values from this dataset took ~25 minutes
+    - After execution of `ragavi-vis`, there was no HTML output. This should not be the case as a default name is given to the output file in the absence of a custom name. Investigation ongoing
+    
+----
+
 ## 20th Aug 2019
 
-### Current  status
+### Current status
 
 - Implemented some features required for the visibility plotter
 - Created a new binary for the plotter under the name `ragavi-vis`. 
@@ -17,8 +30,7 @@ The following were plotted for each test
 - All spectral windows
 - All channels
 
-For Measurement sets with sizes ~1GB, ~6GB and ~40GB, with an aim of estimating
-
+For Measurement sets with sizes ~1GB, ~6GB and ~40GB, with an aim of estimating:
 - Amount of time each combination takes (for each combination of x and y) to be plotted
 - Corresponding sizes of the output HTML files with respect to input MS
 - Approximate time taken to plot MS with different sizes
@@ -27,6 +39,12 @@ Output file size vs input MS size | MS size vs plotting time | Time fo each plot
 -----|--------|--------|
 [[/images/htm_size_vs_ms_size.png]]  | [[/images/ms_size_vs_plot_time.png]] | [[/images/ms_size_vs_plot_time_grouping_combos.svg]]
 
+
+### To Do
+
+- Test ragavi-vis with a large dataset
+- Add a progress bar 
+- Remove underscores from command line switches
 
 ---
 
