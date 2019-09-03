@@ -6,11 +6,35 @@
 
 - Chunk size, x, y minimum and maximum ranges can be supplied by user
 - Argparse function now called in ragavi binaries
-- MS was split on correlations resulting in ~350GB in size and tested.
+
+#### Testing with a smaller MS
+
+The earlier MS was split based on correlation resulting in a ~350GB MS. And an attempt to plot it, with predefined y-axis ranges, still reveals that a significant amount of time is spent in the `datashader` *aggregation stage* and eventually the error below resulted.
+```
+ File "/home/andati/virtual_envs/ragavi3/lib/python3.6/site-packages/dask/compatibility.py", line 130, in reraise
+    raise exc
+  File "/home/andati/virtual_envs/ragavi3/lib/python3.6/site-packages/dask/local.py", line 233, in execute_task
+    result = _execute_task(task, data)
+  File "/home/andati/virtual_envs/ragavi3/lib/python3.6/site-packages/dask/core.py", line 118, in _execute_task
+    args2 = [_execute_task(a, cache) for a in args]
+  File "/home/andati/virtual_envs/ragavi3/lib/python3.6/site-packages/dask/core.py", line 118, in <listcomp>
+    args2 = [_execute_task(a, cache) for a in args]
+  File "/home/andati/virtual_envs/ragavi3/lib/python3.6/site-packages/dask/core.py", line 119, in _execute_task
+    return func(*args2)
+  File "/home/andati/virtual_envs/ragavi3/lib/python3.6/site-packages/dask/array/core.py", line 4224, in concatenate3
+    result = np.empty(shape=shape, dtype=dtype(deepfirst(arrays)))
+numpy.core._exceptions.MemoryError: Unable to allocate array with shape (4096, 4, 158469) and data type float64
+
+```
+
+Limiting the visualisation to only a single correlation, predefined y ranges and selecting every 10 channels for plotting produced a result. However, it took **~50 min** for `datashader` to perform it's aggregations on this dataset.
+
+----
 
 ## 27th Aug 2019
 
 ### Current status
+
 - Added progress bar to ragavi-vis
 - Improved documentation to ragavi. May be ready for Read the Docs
 
