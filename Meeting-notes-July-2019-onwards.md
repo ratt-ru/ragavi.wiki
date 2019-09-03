@@ -1,5 +1,13 @@
 # Visibilities Visualisation Meetings
 
+## 3rd Sept 2019
+
+### Current Status
+
+- Chunk size, x, y minimum and maximum ranges can be supplied by user
+- Argparse function now called in ragavi binaries
+- MS was split on correlations resulting in ~350GB in size and tested.
+
 ## 27th Aug 2019
 
 ### Current status
@@ -8,8 +16,16 @@
 
 #### Testing with a large MS
  This was done using a ~1.7T Measurement Set and the test ran to completion. However, some difficulties were encountered:
+
 - Calculating minimum and maximum values from this dataset took ~25 minutes
 - After execution of `ragavi-vis`, there was no HTML output. This should not be the case as a default name is given to the output file in the absence of a custom name. **Investigation ongoing**
+
+### To Do
+
+- Expose chunk size as command line option
+- Expose x and y minimum and maximum ranges as command line options to alleviate 2 data passes
+- Move call to `argparse` help outside the main function to reduce help loading time
+- Split large MS and test it
 
 ----
 
